@@ -1,0 +1,15 @@
+# .NET build output
+bin/
+obj/
+*.user
+
+# runtime data (sessions, nodes, users) — never commit
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Editors
+.vs/
+.vscode/
+.idea/
